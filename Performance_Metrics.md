@@ -1,29 +1,29 @@
 
-**Status for the gcc Just-In-Time Engine** (for commit [d20bd6e6](https://github.com/Samanti-Das/etiss/commit/d20bd6e6))**:**
+**Status for the gcc Just-In-Time Engine** (for commit [940dbdd7](https://github.com/Samanti-Das/etiss/commit/940dbdd7))**:**
 🥇 New best performance!
 <br/>
-**Current dhrystone MIPS for gcc JIT** **:** 37.26
+**Current dhrystone MIPS for gcc JIT** **:** 91.98
 <br/>
-**Previous best for gcc JIT** (recorded in commit [d20bd6e6](https://github.com/Samanti-Das/etiss/commit/d20bd6e6))**:** 37.26, difference  3.34%
+**Previous best for gcc JIT** (recorded in commit [940dbdd7](https://github.com/Samanti-Das/etiss/commit/940dbdd7))**:** 91.98, difference  146.85%
 <br/>
 <br/>
-**Status for the llvm Just-In-Time Engine** (for commit [d20bd6e6](https://github.com/Samanti-Das/etiss/commit/d20bd6e6))**:**
+**Status for the llvm Just-In-Time Engine** (for commit [940dbdd7](https://github.com/Samanti-Das/etiss/commit/940dbdd7))**:**
 🥇 New best performance!
 <br/>
-**Current dhrystone MIPS for llvm JIT** **:** 22.09
+**Current dhrystone MIPS for llvm JIT** **:** 34.73
 <br/>
-**Previous best for llvm JIT** (recorded in commit [d20bd6e6](https://github.com/Samanti-Das/etiss/commit/d20bd6e6))**:** 22.09, difference  2.22%
-<br/>
-<br/>
-**Status for the tcc Just-In-Time Engine** (for commit [d20bd6e6](https://github.com/Samanti-Das/etiss/commit/d20bd6e6))**:**
-No significant performance change
-<br/>
-**Current dhrystone MIPS for tcc JIT** **:** 27.31
-<br/>
-**Previous best for tcc JIT** (recorded in commit [8bf081a9](https://github.com/Samanti-Das/etiss/commit/8bf081a9))**:** 30.73, difference  -11.13%
+**Previous best for llvm JIT** (recorded in commit [940dbdd7](https://github.com/Samanti-Das/etiss/commit/940dbdd7))**:** 34.73, difference  57.17%
 <br/>
 <br/>
-**Graphical Analysis for the last 10 commits:**
+**Status for the tcc Just-In-Time Engine** (for commit [940dbdd7](https://github.com/Samanti-Das/etiss/commit/940dbdd7))**:**
+🥇 New best performance!
+<br/>
+**Current dhrystone MIPS for tcc JIT** **:** 58.9
+<br/>
+**Previous best for tcc JIT** (recorded in commit [940dbdd7](https://github.com/Samanti-Das/etiss/commit/940dbdd7))**:** 58.9, difference  91.69%
+<br/>
+<br/>
+**Graphical Analysis for the last 11 commits:**
 <br/>
 <br/>
 [[performance_metrics.svg]]
